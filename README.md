@@ -28,11 +28,11 @@ curves. Transitioning into SOC Analyst, Security Analyst, and GRC roles.
 
 ## Certifications
 
+- TryHackMe SOC Level 1 (SAL1 Certified) - 2026
+- TryHackMe AI Security (AI1 Certified) - 2026
 - ISC2 Certified in Cybersecurity (CC) - 2026
-- Google Cybersecurity Certificate - 2024
 - Intro to Splunk - 2025
-- TryHackme SOC Level 1 (SAL1 Certified)
-- TryHackMe AI Security (AI1 Certified)
+- Google Cybersecurity Certificate - 2024
 
 ---
 
