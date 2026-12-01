@@ -21,7 +21,7 @@ curves. Transitioning into SOC Analyst, Security Analyst, and GRC roles.
 
 ## Currently Learning
 
-- TryHackMe SOC Level 1 path (SAL1 certified)
+- TryHackMe SOC Level 2 path (SAL2 certification)
 - Splunk BOTSv3 home lab (active)
 
 ---
@@ -31,6 +31,8 @@ curves. Transitioning into SOC Analyst, Security Analyst, and GRC roles.
 - ISC2 Certified in Cybersecurity (CC) - 2026
 - Google Cybersecurity Certificate - 2024
 - Intro to Splunk - 2025
+- TryHackme SOC Level 1 (SAL1 Certified)
+- TryHackMe AI Security (AI1 Certified)
 
 ---
 
